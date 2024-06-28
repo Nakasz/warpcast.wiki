@@ -1,5 +1,3 @@
-Welcome to the warpcast wiki!
-
 # Setup
 ## Get cookies
 1. Open warpcast.com
