@@ -1,3 +1,4 @@
+![](https://i.pinimg.com/originals/9d/93/89/9d93897d9bcf8f673bce0da640c7118e.jpg)
 # Setup
 ## Get cookies
 1. Open warpcast.com
